@@ -1,1 +1,2 @@
-# Take-home-GIS-project-
+
+<full content of README.md from earlier here>
